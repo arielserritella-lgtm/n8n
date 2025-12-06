@@ -1,0 +1,112 @@
+[
+  {
+    "CustomerID": 1,
+    "Gender": "Male",
+    "Age": 19,
+    "Annual Income ($)": 15000,
+    "Spending Score (1-100)": 39,
+    "Profession": "Healthcare",
+    "Work Experience": 1,
+    "Family Size": 4
+  },
+  {
+    "CustomerID": 2,
+    "Gender": "Male",
+    "Age": 21,
+    "Annual Income ($)": 35000,
+    "Spending Score (1-100)": 81,
+    "Profession": "Engineer",
+    "Work Experience": 3,
+    "Family Size": 3
+  },
+  {
+    "CustomerID": 3,
+    "Gender": "Female",
+    "Age": 20,
+    "Annual Income ($)": 86000,
+    "Spending Score (1-100)": 6,
+    "Profession": "Engineer",
+    "Work Experience": 1,
+    "Family Size": 1
+  },
+  {
+    "CustomerID": 4,
+    "Gender": "Female",
+    "Age": 23,
+    "Annual Income ($)": 59000,
+    "Spending Score (1-100)": 77,
+    "Profession": "Lawyer",
+    "Work Experience": 0,
+    "Family Size": 2
+  },
+  {
+    "CustomerID": 5,
+    "Gender": "Female",
+    "Age": 31,
+    "Annual Income ($)": 38000,
+    "Spending Score (1-100)": 40,
+    "Profession": "Entertainment",
+    "Work Experience": 2,
+    "Family Size": 6
+  },
+  {
+    "CustomerID": 6,
+    "Gender": "Female",
+    "Age": 22,
+    "Annual Income ($)": 58000,
+    "Spending Score (1-100)": 76,
+    "Profession": "Artist",
+    "Work Experience": 0,
+    "Family Size": 2
+  },
+  {
+    "CustomerID": 7,
+    "Gender": "Female",
+    "Age": 35,
+    "Annual Income ($)": 31000,
+    "Spending Score (1-100)": 6,
+    "Profession": "Healthcare",
+    "Work Experience": 1,
+    "Family Size": 3
+  },
+  {
+    "CustomerID": 8,
+    "Gender": "Female",
+    "Age": 23,
+    "Annual Income ($)": 84000,
+    "Spending Score (1-100)": 94,
+    "Profession": "Healthcare",
+    "Work Experience": 1,
+    "Family Size": 3
+  },
+  {
+    "CustomerID": 9,
+    "Gender": "Male",
+    "Age": 64,
+    "Annual Income ($)": 97000,
+    "Spending Score (1-100)": 3,
+    "Profession": "Engineer",
+    "Work Experience": 0,
+    "Family Size": 3
+  },
+  {
+    "CustomerID": 10,
+    "Gender": "Female",
+    "Age": 30,
+    "Annual Income ($)": 98000,
+    "Spending Score (1-100)": 72,
+    "Profession": "Artist",
+    "Work Experience": 1,
+    "Family Size": 4
+  },
+  {
+    "CustomerID": 11,
+    "Gender": "Male",
+    "Age": 67,
+    "Annual Income ($)": 7000,
+    "Spending Score (1-100)": 14,
+    "Profession": "Engineer",
+    "Work Experience": 1,
+    "Family Size": 3
+  }
+]
